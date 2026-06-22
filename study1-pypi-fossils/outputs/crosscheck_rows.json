@@ -1,0 +1,752 @@
+[
+  {
+    "name": "a-selenium-scroll-down-forever",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "mzfont",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "paddle2onnx1",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "mon-calendrier",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "webterm",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "openstack-manifests",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "illumipy",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "Zhihu-QRCode-Login",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pogoocr",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "qot",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "liuyu-tx",
+    "uv": true,
+    "pip": false
+  },
+  {
+    "name": "hatch-tryton",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "geospin-utilities",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "exs-core",
+    "uv": true,
+    "pip": false
+  },
+  {
+    "name": "wcj-handsome",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "cz-mtg-compare-mcp",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "dac-picker",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyBaseManage",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "CertoneMath",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "sai-awesome-test-project",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "fw-pip-test",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "datehelper-now-youre-unemployed",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "rescalculator",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "ticktock",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "checkkit",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "types-boto3-ecr-public",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "book7",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "insurance-monitoring",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "medialog.googlefonts",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "kaifrana",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "chobo",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "oop-guessing-game",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "nimrodel",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyramid-debugtoolbar-api-performance",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "symbolic",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pip-services3-azure",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "elkatip",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "IsraeliQueue",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pymordial",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "shuup-mirage-field",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "ros-cdk-datahub",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "licface",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "opentelemetry-processor-baggage",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "gfs-req",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "profiler-qgis-plugin",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "beaverpy",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "aih",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyla-linter",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "mLab-Doppler-Radar-Tool",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "nullbytes",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "znlp",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "tocketry",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "scitex-gists",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "celery-bloom",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "aa-altcorp",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "transformer-discord-notifier",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pdbnucleicacids",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "types-libtorrent",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "jsonhandlerdb",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "this.img",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "srupy",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "formattr",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "bekci",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "fait-prism-core",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "route-visualization-pkg",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "Flask-Webdriver",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "kensakun",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "PyForgeAPI",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "odds-conversion-tb",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "drivnal",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "dask-mongo",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pytest-docker-py",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "ccatterina.pymodbus",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "plexauth",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "cloud-notify",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pymdp",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "parameteriser",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "timefyi",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "hot-recharge",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "iflow-mcp_naebo_external-recon",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "coopr.plugins.neos",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "keeper-keys",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyDRTtools",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "resume-gen",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "eko",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "QuizMaster",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "pyintacct",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "nxva",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "hikaru-codegen",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "CC-probability",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "reddit-download",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "mechanical-markdown",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "itly-plugin-braze",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "building-plus",
+    "uv": true,
+    "pip": false
+  },
+  {
+    "name": "python-xbtesting",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "fn-arg-validator",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "honeycloud",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyiron-glass",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "jdcloud-agentgrid-cli",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "sonata",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "APIFredTorVergata",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "get-spotlights",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "bitgrit-cloud-api",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "opensprinkler-ha",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "dolmen.storage",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "DQRAlert",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "RQmargin",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "castroredux",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "dcpmessage",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "subtitle-normalizer",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "webracer",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "arpalm",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "bugyi.tools",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "testwizard.android-set-top-box",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "tidaloauth4mopidy",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "sw-product-lib",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "gshconverter",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "mgefinder",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "project-dataset",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "flaked",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "summon-python",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "crewai-x402search",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "dna-segmentation-benchmark",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "exam-avezorgen",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pywinter",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "odoo11-addon-partner-multi-relation",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "proxygrab",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "spec2scl",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "payzone",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "sigit-code",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "pyearthtools-tutorial",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "myratings",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "bytedance-flow-dataops-sdk",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "grpc-micorservice-discover",
+    "uv": true,
+    "pip": false
+  },
+  {
+    "name": "colablink",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "ragxplorer",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "paig-evaluation",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "rqm-pennylane",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "js.bootstrap",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "quickq",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "textgrid-convert-ina",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "kigam-shinty-text-writer",
+    "uv": false,
+    "pip": false
+  },
+  {
+    "name": "foolbox",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "securelayerx",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "gqylpy3",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "drf-firebase-auth-cavoke",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "ucode-cli",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "aiomysql-fork",
+    "uv": true,
+    "pip": true
+  },
+  {
+    "name": "liteboty-stream",
+    "uv": true,
+    "pip": false
+  },
+  {
+    "name": "collective.z3cform.html5widgets",
+    "uv": true,
+    "pip": true
+  }
+]

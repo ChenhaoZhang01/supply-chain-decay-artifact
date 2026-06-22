@@ -1,0 +1,37 @@
+{
+  "mode": "real",
+  "pyver": "3.12",
+  "n_sampled": 300,
+  "n_decided": 300,
+  "n_timeouts": 0,
+  "fossil_prevalence": 0.12666666666666668,
+  "prevalence_ci95": [
+    0.09325000000000001,
+    0.16333333333333333
+  ],
+  "failure_causes": {
+    "python_incompatible": 3,
+    "unsatisfiable_dependencies": 23,
+    "build_failure": 10,
+    "other": 1,
+    "not_found_or_no_release": 1
+  },
+  "survival_by_age": {
+    "0": 0.9222222222222223,
+    "1": 0.9166666666666666,
+    "2": 0.9583333333333334,
+    "3": 0.9230769230769231,
+    "4": 0.9259259259259259,
+    "5": 0.9230769230769231,
+    "6": 0.9166666666666666,
+    "7": 0.875,
+    "8": 0.9,
+    "9": 0.8,
+    "10": 0.8888888888888888,
+    "11": 1.0,
+    "12": 0.8,
+    "15": 0.3333333333333333
+  },
+  "elapsed_sec": 22.1,
+  "caveat": "resolution allows sdist builds (executes setup.py, 60s timeout); uniform index sample"
+}

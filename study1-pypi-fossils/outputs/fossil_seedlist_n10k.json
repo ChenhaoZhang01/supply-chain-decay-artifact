@@ -1,0 +1,1402 @@
+[
+  {
+    "name": "paddle2onnx1",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 4.177960301163586,
+    "requires_python": ""
+  },
+  {
+    "name": "openstack-manifests",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "pyBaseManage",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "qot",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 7.337440109514032,
+    "requires_python": ""
+  },
+  {
+    "name": "sai-awesome-test-project",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 3.028062970568104,
+    "requires_python": null
+  },
+  {
+    "name": "gfs-req",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "aa-altcorp",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.1718001368925393,
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "fait-prism-core",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 0.2190280629705681,
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "Flask-Webdriver",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "coopr.plugins.neos",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "drivnal",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.555783709787816,
+    "requires_python": null
+  },
+  {
+    "name": "QuizMaster",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "python-xbtesting",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 15.329226557152635,
+    "requires_python": null
+  },
+  {
+    "name": "odoo11-addon-partner-multi-relation",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 3.028062970568104,
+    "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*"
+  },
+  {
+    "name": "pywinter",
+    "fossil": true,
+    "cause": "other",
+    "age_years": 0.5612594113620808,
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "mgefinder",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 5.639972621492129,
+    "requires_python": ""
+  },
+  {
+    "name": "bytedance-flow-dataops-sdk",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "colablink",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "kigam-shinty-text-writer",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.13689253935660506,
+    "requires_python": ">=3.14.3"
+  },
+  {
+    "name": "tiddlywebplugins.devstore",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 15.997262149212867,
+    "requires_python": null
+  },
+  {
+    "name": "py_canalyzer",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 2.3600273785078714,
+    "requires_python": ">=3.8,<4.0"
+  },
+  {
+    "name": "boomboxlib",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.09308692676249145,
+    "requires_python": ">=3.11"
+  },
+  {
+    "name": "ereuse-desktop-app",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 8.030116358658454,
+    "requires_python": ""
+  },
+  {
+    "name": "liyc-hand-superset",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 6.830937713894593,
+    "requires_python": ""
+  },
+  {
+    "name": "stellarbot",
+    "fossil": true,
+    "cause": "not_found_or_no_release",
+    "age_years": 2.7679671457905544,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo-connector-2",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 7.685147159479809,
+    "requires_python": ">=3.*"
+  },
+  {
+    "name": "redisrpc",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "django-easy-contact",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 9.883641341546886,
+    "requires_python": null
+  },
+  {
+    "name": "test-gh-actions",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 5.574264202600959,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "odoo14-addon-sale-commission-queued",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.0376454483230664,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "mqtt-watchdir",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.574948665297741,
+    "requires_python": ""
+  },
+  {
+    "name": "attribution-analysis",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "vivek",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 10.13552361396304,
+    "requires_python": null
+  },
+  {
+    "name": "AarontestAaron",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "rake",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.457221081451062,
+    "requires_python": null
+  },
+  {
+    "name": "StockDS5010",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "waymo-od-tf2-0",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 6.661190965092403,
+    "requires_python": ">=2"
+  },
+  {
+    "name": "odoo-addon-web-session-auto-close",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.008213552361396304,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "byted-overpass-magellan-rag-common",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "ispyd",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "tamu-axolotl",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 5.171800136892539,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo12-addon-report-substitute",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.7679671457905544,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "bespin-cli",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 6.896646132785763,
+    "requires_python": ""
+  },
+  {
+    "name": "pytest-discord-fork",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo14-addon-ssi-l10n-id-taxform",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.8624229979466119,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "SureTypeSC",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 5.590691307323751,
+    "requires_python": ">=3"
+  },
+  {
+    "name": "makehash-python",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "nlptoolkit-annotatedsentence-cy",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 0.11772758384668036,
+    "requires_python": null
+  },
+  {
+    "name": "CellNet",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 6.9897330595482545,
+    "requires_python": ""
+  },
+  {
+    "name": "asmc-preparedecoding",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 0.70362765229295,
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "httpuploader",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 2.3846680355920604,
+    "requires_python": ""
+  },
+  {
+    "name": "dcm2niixpy",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 3.9507186858316223,
+    "requires_python": ">=3.7.0,<4.0"
+  },
+  {
+    "name": "PySol",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "chatgpt-to-markdown",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.2518822724161533,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "odoo10-addon-connector-lengow-amazon",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 7.184120465434634,
+    "requires_python": "~=2.7"
+  },
+  {
+    "name": "nasaeventtracker",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "luxcorerender-opencl",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 8.095824777549623,
+    "requires_python": ""
+  },
+  {
+    "name": "byted-pydcmi",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "mikoto",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.279260780287474,
+    "requires_python": null
+  },
+  {
+    "name": "django-bootstrap6",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo12-addon-beesdoo-pos",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 3.1074606433949348,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "quantiphyse-deeds",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.659822039698836,
+    "requires_python": ""
+  },
+  {
+    "name": "sifang-bank-selenum-boc",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.09582477754962354,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "odoo14-addons-oca-queue",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.967830253251198,
+    "requires_python": ""
+  },
+  {
+    "name": "monk-keras-cuda92",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 5.867214236824093,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "pfrock-static-plugin",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 10.124572210814511,
+    "requires_python": null
+  },
+  {
+    "name": "ap-utils",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "jai",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 6.195756331279945,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "bilibiliAudioDownloader",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "crisp-ase",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 0.3531827515400411,
+    "requires_python": null
+  },
+  {
+    "name": "aioctutils",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo10-addon-customer-outstanding-statement",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 2.8501026694045173,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo8-addon-stock-picking-invoice-product-group",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 9.163586584531142,
+    "requires_python": ""
+  },
+  {
+    "name": "cauth",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "dbThrottle",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 9.442847364818617,
+    "requires_python": null
+  },
+  {
+    "name": "MagikEDA",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 10.69678302532512,
+    "requires_python": null
+  },
+  {
+    "name": "neo4jdb",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 10.54072553045859,
+    "requires_python": null
+  },
+  {
+    "name": "VALL-E-X",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.598220396988364,
+    "requires_python": ""
+  },
+  {
+    "name": "rekono-cli",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 3.028062970568104,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "mymetal",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.388774811772758,
+    "requires_python": ""
+  },
+  {
+    "name": "ginext-gtk",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.008213552361396304,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "bidaf-keras",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 7.123887748117728,
+    "requires_python": ""
+  },
+  {
+    "name": "course_backup",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 10.154688569472963,
+    "requires_python": null
+  },
+  {
+    "name": "libqtum",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo-addon-stock-account-change-qty-reason",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.0677618069815196,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "odoo14-addon-ssi-stock-route-m2o-configurator-mixin",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.5489390828199863,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "onemkl-sycl-distributed-dft",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.12867898699520877,
+    "requires_python": null
+  },
+  {
+    "name": "Topsis-Jai-102003457",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "mentality",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo13-addon-stock-location-tray",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.7679671457905544,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "nv-ingest",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.09856262833675565,
+    "requires_python": null
+  },
+  {
+    "name": "zc.recipe.wrapper",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 16.05475701574264,
+    "requires_python": null
+  },
+  {
+    "name": "bzcache",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 11.926078028747433,
+    "requires_python": null
+  },
+  {
+    "name": "troll",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "xspharm",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 2.598220396988364,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "NehorayRapid1",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 3.2826830937713893,
+    "requires_python": ""
+  },
+  {
+    "name": "acceso-x402",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "occam",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.227241615331964,
+    "requires_python": null
+  },
+  {
+    "name": "Advanced-Embed",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "TDMS-Conver",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.544832306639288,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo13-addon-brand",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.7679671457905544,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "geojsonpy",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "openccu-data",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.08487337440109514,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "LoanEligibilityPredictionSystem",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 1.1498973305954825,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "alphabot",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 10.379192334017796,
+    "requires_python": null
+  },
+  {
+    "name": "development.txt",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "hypermax",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 6.631074606433949,
+    "requires_python": ">=3"
+  },
+  {
+    "name": "repy",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "mikomusic",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "plonedistro.derico",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 4.290212183436003,
+    "requires_python": ">=3.8,<3.10"
+  },
+  {
+    "name": "crypto-crawler",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 4.517453798767967,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "light-pfp-evaluate",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.2402464065708418,
+    "requires_python": null
+  },
+  {
+    "name": "nans-are-numbers",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.728268309377139,
+    "requires_python": ""
+  },
+  {
+    "name": "affidiff",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.13963039014373715,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "my-genttxt-utils",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "COCHENNEC-CONVERTER",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "nandini",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo12-addon-stock-picking-show-backorder",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.3874058863791925,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "odoo10-addon-partner-vat-unique",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 7.279945242984257,
+    "requires_python": "~=2.7"
+  },
+  {
+    "name": "odoo-addon-account-fiscal-position-partner-type",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.0,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "odoo-addon-auto-save-extend",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 0.919917864476386,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "findclone-api",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.405201916495551,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "concurrent_tree_crawler",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 14.699520876112253,
+    "requires_python": null
+  },
+  {
+    "name": "Varnam",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "haas-python-sn74hc595",
+    "fossil": true,
+    "cause": "other",
+    "age_years": 3.972621492128679,
+    "requires_python": ""
+  },
+  {
+    "name": "yoggopoth",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 2.130047912388775,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "modlunky",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.68993839835729,
+    "requires_python": null
+  },
+  {
+    "name": "random-test",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "cwb-utils",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 0.5393566050650239,
+    "requires_python": "<3.15,>=3.12"
+  },
+  {
+    "name": "test-acceldata-sdk",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.6078028747433265,
+    "requires_python": null
+  },
+  {
+    "name": "example-package-passanger3",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "bill-extractor-mcp",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "asm3model",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.1806981519507187,
+    "requires_python": "==3.12.*"
+  },
+  {
+    "name": "vbio",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 7.104722792607803,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo8-addon-website-seo-redirection",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 3.0034223134839153,
+    "requires_python": ""
+  },
+  {
+    "name": "ocr-testbed",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 10.028747433264886,
+    "requires_python": null
+  },
+  {
+    "name": "skippy-pad",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.05201916495551,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "isotoma.recipe.squid",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 15.145790554414784,
+    "requires_python": null
+  },
+  {
+    "name": "nvidia-cuda-nvcc-cu114",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 3.893223819301848,
+    "requires_python": ""
+  },
+  {
+    "name": "mermaid2conf",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo14-addon-shopinvader-sale-amount-by-group",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.8781656399726214,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "SkvalpOpt",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "neuroimage-denoiser-gui",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.2073921971252566,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "parsiclaw",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo13-addon-mgmtsystem-nonconformity-product",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.184804928131417,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "Qactuar",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 6.321697467488022,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "soapfish",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "openobject-library",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 13.27583846680356,
+    "requires_python": null
+  },
+  {
+    "name": "robomaster-sdk-modern",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.15605749486652978,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "odoo13-addon-account-analytic-required",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.13689253935660506,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "calctp",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "jarvis-project",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "odoo13-addon-website-sale-product-sort",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.6639288158795345,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "dremiopy",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 7.143052703627652,
+    "requires_python": ""
+  },
+  {
+    "name": "Anki-Overdrive-Windows",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 3.2908966461327855,
+    "requires_python": ""
+  },
+  {
+    "name": "Dorytea2",
+    "fossil": true,
+    "cause": "not_found_or_no_release",
+    "age_years": 2.198494182067077,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "mdx_plantuml_urls",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 9.716632443531827,
+    "requires_python": null
+  },
+  {
+    "name": "odoo9-addon-account-analytic-required",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 4.216290212183436,
+    "requires_python": "~=2.7"
+  },
+  {
+    "name": "odoo8-addon-sale-reason-to-export",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 3.0444900752908968,
+    "requires_python": "~=2.7"
+  },
+  {
+    "name": "evabgp",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "django-tumblelog",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 14.264202600958248,
+    "requires_python": null
+  },
+  {
+    "name": "cli-mit-wuff-und-wau-sandra-gufler",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "wolfssl",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 0.44353182751540043,
+    "requires_python": null
+  },
+  {
+    "name": "pyemaps",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.2238193018480492,
+    "requires_python": ">=3.7"
+  },
+  {
+    "name": "odoo-addon-account-invoice-overdue-reminder",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.08213552361396304,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "neuzip",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 1.6071184120465434,
+    "requires_python": null
+  },
+  {
+    "name": "hellopkgmassie",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "autort",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.724161533196441,
+    "requires_python": ""
+  },
+  {
+    "name": "nester-teste-fabio",
+    "fossil": true,
+    "cause": "not_found_or_no_release",
+    "age_years": 8.019164955509925,
+    "requires_python": ""
+  },
+  {
+    "name": "MDy",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "comdexpy",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.245037645448323,
+    "requires_python": ""
+  },
+  {
+    "name": "django-kvideos",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.985626283367557,
+    "requires_python": null
+  },
+  {
+    "name": "Haxorsiamphisher",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "manascb1344-youtube-upload",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "qfast-sc",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 6.091718001368926,
+    "requires_python": ">=3.5, <4"
+  },
+  {
+    "name": "lsystems-core",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.2053388090349076,
+    "requires_python": ">=3.14"
+  },
+  {
+    "name": "wrapy",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "zaif-client",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 7.132101300479124,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo13-addon-stock-vertical-lift-packaging-type",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.7679671457905544,
+    "requires_python": ">=3.5"
+  },
+  {
+    "name": "f5py",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 2.2669404517453797,
+    "requires_python": ""
+  },
+  {
+    "name": "parallel-queue",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 12.980150581793293,
+    "requires_python": null
+  },
+  {
+    "name": "AI4Earth",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 4.271047227926078,
+    "requires_python": ""
+  },
+  {
+    "name": "Geraldo",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 13.344284736481862,
+    "requires_python": null
+  },
+  {
+    "name": "imfusion-sdk-imagemath",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 0.5338809034907598,
+    "requires_python": ">=3.9"
+  },
+  {
+    "name": "scunveil",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 0.04380561259411362,
+    "requires_python": "<3.12,>=3.9"
+  },
+  {
+    "name": "odoo10-addon-membership-prorrate",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.8966461327857633,
+    "requires_python": "~=2.7"
+  },
+  {
+    "name": "napari-PixSeq",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 2.0533880903490758,
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "django-rest-auth-forked",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 4.342231348391513,
+    "requires_python": ""
+  },
+  {
+    "name": "just-semantic-search-server-cuda",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.5475701574264202,
+    "requires_python": "<3.15,>=3.10"
+  },
+  {
+    "name": "tabl",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 6.245037645448323,
+    "requires_python": ">=3.8"
+  },
+  {
+    "name": "odoo-addon-cms-status-message",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 0.07392197125256673,
+    "requires_python": ">=3.10"
+  },
+  {
+    "name": "odoo14-addon-pos-order-remove-line",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 2.6639288158795345,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "sdqlib",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "sy",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 14.989733059548255,
+    "requires_python": null
+  },
+  {
+    "name": "odoo14-addon-sale-report-delivery-date",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.325119780971937,
+    "requires_python": ">=3.6"
+  },
+  {
+    "name": "wagtailcodeblock-shiki",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": null,
+    "requires_python": null
+  },
+  {
+    "name": "liveprofiler",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 9.932922655715263,
+    "requires_python": ""
+  },
+  {
+    "name": "approxlib",
+    "fossil": true,
+    "cause": "python_incompatible",
+    "age_years": 3.838466803559206,
+    "requires_python": ">=3.7.13,<4.0.0"
+  },
+  {
+    "name": "DiscUtils",
+    "fossil": true,
+    "cause": "build_failure",
+    "age_years": 2.2888432580424367,
+    "requires_python": ""
+  },
+  {
+    "name": "odoo14-addon-account-invoice-overdue-reminder",
+    "fossil": true,
+    "cause": "unsatisfiable_dependencies",
+    "age_years": 1.3963039014373717,
+    "requires_python": ">=3.6"
+  }
+]

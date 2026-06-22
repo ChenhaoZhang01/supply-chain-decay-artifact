@@ -1,0 +1,27 @@
+{
+  "mode": "real",
+  "transformers_version": "5.5.0",
+  "metric": "AutoConfig-resolvable (config.json only; necessary precondition for from_pretrained)",
+  "n_sampled": 200,
+  "n_decided": 185,
+  "n_timeout": 15,
+  "resolvable_rate": 0.44324324324324327,
+  "resolvable_rate_excl_gated": 0.47126436781609193,
+  "needs_trust_remote_code_count": 10,
+  "failure_causes": {
+    "gated_or_auth": 11,
+    "unknown_architecture": 70,
+    "other_error": 11,
+    "needs_trust_remote_code": 10,
+    "removed_or_missing": 1
+  },
+  "survival_by_age": {
+    "0": 0.38,
+    "1": 0.486,
+    "2": 0.643,
+    "3": 0.5,
+    "4": 0.857
+  },
+  "elapsed_sec": 998.4,
+  "caveat": "config-resolvable over-counts vs full weight load; gated separated; transient excluded"
+}

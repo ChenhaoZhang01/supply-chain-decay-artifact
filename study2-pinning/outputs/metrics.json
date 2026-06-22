@@ -1,0 +1,46 @@
+{
+  "mode": "demo",
+  "planted_signal": false,
+  "n_repos": 12000,
+  "overall_install_rate": 0.6999166666666666,
+  "rot_rate_per_year_lambda": 0.0005978480413328082,
+  "runnable_halflife_years": null,
+  "rot_rate_pinned": 0.004279206952392711,
+  "rot_rate_unpinned": -0.002423214233733569,
+  "pinned_slows_rot": false,
+  "failure_causes": {
+    "yanked_or_missing_release": 1076,
+    "python_incompatible": 624,
+    "version_solve_fail": 1426,
+    "build_error": 475
+  },
+  "survival_curve": {
+    "age_years": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "frac_installs": [
+      0.7212543554006968,
+      0.682277318640955,
+      0.6958661417322834,
+      0.6955357142857143,
+      0.6971109040074557,
+      0.7209523809523809,
+      0.6833184656556646,
+      0.7060414788097386,
+      0.7128157156220767,
+      0.690990990990991,
+      0.6931506849315069
+    ]
+  },
+  "verdict": "no age-dependent rot (null)"
+}

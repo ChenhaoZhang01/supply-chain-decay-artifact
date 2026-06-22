@@ -1,0 +1,30 @@
+{
+  "mode": "real",
+  "source": "arxiv->github (requirements.txt|pyproject.toml)",
+  "pyver": "3.13",
+  "n_papers": 4950,
+  "n_with_github_link": 319,
+  "n_resolved": 100,
+  "n_no_manifest": 218,
+  "install_success_rate": 0.38,
+  "rot_rate_lambda_per_year": -0.15918981410420235,
+  "install_rate_pinned": 0.15384615384615385,
+  "install_rate_unpinned": 0.8,
+  "n_pinned": 65,
+  "n_unpinned": 35,
+  "failure_causes": {
+    "other": 4,
+    "build_failure": 14,
+    "unsatisfiable_dependencies": 44
+  },
+  "survival_by_age": {
+    "2": 0.364,
+    "3": 0.304,
+    "4": 0.286,
+    "5": 0.455,
+    "6": 0.5,
+    "7": 0.75
+  },
+  "elapsed_sec": 305.9,
+  "caveat": "repos linked in arXiv abstract/comment; requirements.txt|pyproject deps; uv builds sdists (timeout)"
+}

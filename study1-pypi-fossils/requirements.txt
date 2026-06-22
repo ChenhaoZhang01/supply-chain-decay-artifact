@@ -1,0 +1,8 @@
+# demo (offline) deps
+numpy
+matplotlib
+
+# real-data mode
+requests
+packaging
+# uv               # full study: `uv pip install --dry-run` in disposable venvs

@@ -1,0 +1,22 @@
+{
+  "mode": "resolver-crosscheck",
+  "pyver": "3.13",
+  "n_sampled": 150,
+  "n_decided_both": 150,
+  "uv_fossil_prevalence": 0.12666666666666668,
+  "pip_fossil_prevalence": 0.16,
+  "raw_agreement": 0.9666666666666667,
+  "cohen_kappa": 0.8645720476706392,
+  "confusion": {
+    "both_fossil": 19,
+    "both_installable": 126,
+    "uv_fossil_pip_ok": 0,
+    "pip_fossil_uv_ok": 5
+  },
+  "mcnemar_chi2": 3.2,
+  "mcnemar_p": 0.07363827012030265,
+  "n_uv_timeout": 0,
+  "n_pip_timeout": 0,
+  "elapsed_sec": 236.9,
+  "interpretation": "resolvers agree"
+}

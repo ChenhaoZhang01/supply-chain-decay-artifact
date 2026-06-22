@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "paige-ai/Virchow2",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.8453114305270362
+  },
+  {
+    "id": "DavidAU/Qwen3.5-9B-Deckard-Claude-DIMOE-Uncensored-Heretic-Thinking-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.2135523613963039
+  },
+  {
+    "id": "Chroma111/general-models",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.0869267624914443
+  },
+  {
+    "id": "stepfun-ai/Step-3.7-Flash-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.03559206023271732
+  },
+  {
+    "id": "zai-org/GLM-OCR",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.3586584531143053
+  },
+  {
+    "id": "stabilityai/stable-audio-open-small",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.0787132101300478
+  },
+  {
+    "id": "AtomicChat/gemma-4-31B-it-assistant-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.09308692676249145
+  },
+  {
+    "id": "google-bert/bert-base-multilingual-uncased",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "cyankiwi/Qwen3-Omni-30B-A3B-Instruct-AWQ-8bit",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.6954140999315537
+  },
+  {
+    "id": "kleybrink/Qwen3.6-35B-A3B-Hybrid-INT4-FP8-MTP",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.10403832991101986
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.7248459958932238
+  },
+  {
+    "id": "LiquidAI/LFM2.5-1.2B-Base-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.4271047227926078
+  },
+  {
+    "id": "CohereLabs/tiny-aya-global",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 0.3203285420944558
+  },
+  {
+    "id": "nvidia/GR00T-N1-2B",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 1.264887063655031
+  },
+  {
+    "id": "yeniguno/mbart50-turkish-grammar-corrector",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 1.2019164955509924
+  },
+  {
+    "id": "Sami92/XLM-R-Large-Disinfo-Narrative-Classifier",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 1.8480492813141685
+  },
+  {
+    "id": "junaid008/qehwa-pashto-llm",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.243668720054757
+  },
+  {
+    "id": "google-bert/bert-large-cased-whole-word-masking-finetuned-squad",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "canada-quant/DeepSeek-V4-Flash-NVFP4-FP8-MTP",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.05475701574264202
+  },
+  {
+    "id": "occ-ai/OCC-RAG-0.6B",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.03285420944558522
+  },
+  {
+    "id": "mlx-community/Lens-3.8B-bf16",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.02737850787132101
+  },
+  {
+    "id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.49555099247091033
+  },
+  {
+    "id": "facebook/mms-1b-all",
+    "loads": true,
+    "cause": null,
+    "age_years": 3.0390143737166326
+  },
+  {
+    "id": "mradermacher/MN-Raven-12B-v1-i1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "pyannote/speaker-diarization",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "mradermacher/Huihui-LFM2.5-8B-A1B-abliterated-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.024640657084188913
+  },
+  {
+    "id": "unsloth/Qwen3-235B-A22B-GGUF",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.1170431211498972
+  },
+  {
+    "id": "hkunlp/instructor-xl",
+    "loads": true,
+    "cause": null,
+    "age_years": 3.4715947980835042
+  },
+  {
+    "id": "kakrotto/Qwen3.6-27B-heretic-v3-FP8",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.12867898699520877
+  },
+  {
+    "id": "ZJU-AI4H/Hulu-Med-32B",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.6680355920602327
+  },
+  {
+    "id": "sanjikiren/interview-coach-llama3-8b",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.049281314168377825
+  },
+  {
+    "id": "Johnblick187/Nexus-Coder-5Q3-v2.0",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.11772758384668036
+  },
+  {
+    "id": "ragavsachdeva/magiv3",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.2813141683778233
+  },
+  {
+    "id": "stabilityai/stable-video-diffusion-img2vid-xt",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 2.5516769336071183
+  },
+  {
+    "id": "elte-nlp/Racka-4B-GGUF",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 0.37782340862423
+  },
+  {
+    "id": "hakurei/waifu-diffusion",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 3.7782340862423
+  },
+  {
+    "id": "vantagewithai/FireRed-Image-Edit-1.1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.27104722792607805
+  },
+  {
+    "id": "TheDrummer/Tiger-Gemma-12B-v3-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.9500342231348392
+  },
+  {
+    "id": "stabilityai/stable-audio-open-1.0",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 2.0451745379876796
+  },
+  {
+    "id": "Crownelius/Crow-4B-Opus-4.6-Distill-Heretic_Qwen3.5",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.27104722792607805
+  },
+  {
+    "id": "Ayodele01/Gemma-4-12B-Gemini-3.5-flash-Reasoning-Distill-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "mradermacher/gemma-3-12b-it-qat-abliterated-i1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.0321697467488022
+  },
+  {
+    "id": "WhiteRabbitNeo/WhiteRabbitNeo-13B-v1",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.4804928131416837
+  },
+  {
+    "id": "vasista22/whisper-telugu-base",
+    "loads": true,
+    "cause": null,
+    "age_years": 3.4715947980835042
+  },
+  {
+    "id": "UnplannedAI/NSFW-XL",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 2.020533880903491
+  },
+  {
+    "id": "Wan-AI/Wan2.2-Animate-14B",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.7446954140999316
+  },
+  {
+    "id": "LibertAIDAI/Gemma-4-12B-IT-NVFP4-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "prism-ml/bonsai-image-ternary-4B-gemlite-2bit",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.05475701574264202
+  },
+  {
+    "id": "Falconsai/text_summarization",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.6365503080082138
+  },
+  {
+    "id": "cyankiwi/Nex-N2-mini-AWQ-INT4",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.0054757015742642025
+  },
+  {
+    "id": "meta-llama/Llama-3.2-3B",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.7248459958932238
+  },
+  {
+    "id": "Maincode/Maincoder-1B",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.459958932238193
+  },
+  {
+    "id": "HuggingFaceTB/SmolLM2-135M",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.6071184120465434
+  },
+  {
+    "id": "FacebookAI/xlm-roberta-large-finetuned-conll03-english",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "mlx-community/Qwen3-4B-Instruct-2507-bf16",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.4216290212183436
+  },
+  {
+    "id": "ecmwf/aifs-ens-2.0",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.3805612594113621
+  },
+  {
+    "id": "google/gemma-4-E4B",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.2737850787132101
+  },
+  {
+    "id": "osiria/minilm-l6-h384-italian-cross-encoder",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.6639288158795345
+  },
+  {
+    "id": "FastVideo/CausalWan2.2-I2V-A14B-Preview-Diffusers",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.5694729637234771
+  },
+  {
+    "id": "google/gemma-4-E2B-it-qat-q4_0-unquantized-assistant",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.03285420944558522
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.5906913073237507
+  },
+  {
+    "id": "nvidia/Cosmos-Guardrail1",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.2594113620807665
+  },
+  {
+    "id": "ai-forever/Pollux-4B-Judge",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.16153319644079397
+  },
+  {
+    "id": "meta-llama/Llama-3.1-70B",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.9055441478439425
+  },
+  {
+    "id": "SeeSee21/Z-Anime",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.12594113620807665
+  },
+  {
+    "id": "thelamapi/next2.5-i1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.24914442162902123
+  },
+  {
+    "id": "google/electra-base-discriminator",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "nvidia/Cosmos-Predict2.5-2B",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 0.8815879534565366
+  },
+  {
+    "id": "CISCai/gemma-4-31B-it-NVFP4-turbo-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.15058179329226556
+  },
+  {
+    "id": "deepseek-community/DeepSeek-OCR-2",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.038329911019849415
+  },
+  {
+    "id": "kakaocorp/kanana-2-30b-a3b-thinking-2601",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.4024640657084189
+  },
+  {
+    "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.7193702943189597
+  },
+  {
+    "id": "Brunobkr/OFFELLIA_Q4_0_gemma-4-12B-it.gguf",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "ThingAI/Quark-270m-Base",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.010951403148528405
+  },
+  {
+    "id": "google/codegemma-2b",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 2.220396988364134
+  },
+  {
+    "id": "acvlab/ABot-OCR",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.04106776180698152
+  },
+  {
+    "id": "anthracite-org/magnum-v4-72b",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 1.7193702943189597
+  },
+  {
+    "id": "mlx-community/Llama-3.3-70B-Instruct-4bit-DWQ",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 1.0485968514715949
+  },
+  {
+    "id": "bartowski/rpDungeon_Gemma4-31b-Gembrain-Equinox-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.030116358658453114
+  },
+  {
+    "id": "s-batman/Qwopus3.6-27B-v2-NVFP4-MTP-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.030116358658453114
+  },
+  {
+    "id": "TheBloke/deepseek-llm-7B-chat-GGUF",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 2.529774127310062
+  },
+  {
+    "id": "OpenVINO/Qwen3-8B-int4-ov",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 1.111567419575633
+  },
+  {
+    "id": "Edoardo-BS/hubert-ecg-large",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 1.5195071868583163
+  },
+  {
+    "id": "spectator2026/MiMo-V2.5-AWQ-int4",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.0027378507871321013
+  },
+  {
+    "id": "DavidAU/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.5612594113620808
+  },
+  {
+    "id": "cyankiwi/GLM-4.5-Air-AWQ-4bit",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.865160848733744
+  },
+  {
+    "id": "ostris/zimage_turbo_training_adapter",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.5311430527036276
+  },
+  {
+    "id": "hanhainebula/reason-embed-qwen3-4b-0928",
+    "loads": null,
+    "cause": "resolve_timeout",
+    "age_years": 0.6625598904859685
+  },
+  {
+    "id": "Zuntan/Wan22-I2V_A14B-Lightning-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.8323066392881588
+  },
+  {
+    "id": "litert-community/Gecko-110m-en",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.2484599589322383
+  },
+  {
+    "id": "igorls/gemma-4-12B-it-qat-q4_0-unquantized-heretic-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.010951403148528405
+  },
+  {
+    "id": "osunlp/QUEST-35B-RL",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.09034907597535935
+  },
+  {
+    "id": "mconcat/Qwopus3.6-27B-v2-AWQ-4bit",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.049281314168377825
+  },
+  {
+    "id": "timteh673/Qwen3.5-397B-A17B-Uncensored-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.1998631074606434
+  },
+  {
+    "id": "google/gemma-4-E2B-it-qat-mobile-ct",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.02190280629705681
+  },
+  {
+    "id": "unsloth/gemma-4-31B-it-GGUF",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.19164955509924708
+  },
+  {
+    "id": "google/gemma-4-12B-it-qat-w4a16-ct",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.013689253935660506
+  },
+  {
+    "id": "aufklarer/DeepFilterNet3-CoreML",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.2683093771389459
+  },
+  {
+    "id": "lablab-ai-amd-developer-hackathon/CyberSecQwen-4B",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.09034907597535935
+  },
+  {
+    "id": "mradermacher/Qliphoth-12B-v1.2-i1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.030116358658453114
+  },
+  {
+    "id": "black-forest-labs/FLUX.2-klein-4b-fp8",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.4024640657084189
+  },
+  {
+    "id": "google/functiongemma-270m-it",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.6707734428473648
+  },
+  {
+    "id": "facebook/musicgen-stereo-melody-large",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.631074606433949
+  },
+  {
+    "id": "KoboldAI/LLaMA2-13B-Tiefighter",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.64476386036961
+  },
+  {
+    "id": "google/siglip2-giant-opt-patch16-256",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.3086926762491444
+  },
+  {
+    "id": "lmstudio-community/Qwen3.6-35B-A3B-MLX-4bit",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.15058179329226556
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-Base-BF16",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.2518822724161533
+  },
+  {
+    "id": "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.019164955509924708
+  },
+  {
+    "id": "ManniX-ITA/gemma-4-A4B-98e-v7-coder-it-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "veyra-ai/Kairo-5M-Gemma4-Base",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.04380561259411362
+  },
+  {
+    "id": "mlx-community/Hy-MT2-1.8B-8bit",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.04106776180698152
+  },
+  {
+    "id": "mradermacher/Zero-To-CAD-Qwen3-VL-2B-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.09856262833675565
+  },
+  {
+    "id": "mlabonne/gemma-3-4b-it-abliterated",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.2347707049965777
+  },
+  {
+    "id": "OpenLLM-France/Luciole-1B-Base",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.30937713894592744
+  },
+  {
+    "id": "Wan-AI/Wan2.2-S2V-14B",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.7912388774811773
+  },
+  {
+    "id": "DMetaSoul/sbert-chinese-general-v2-distill",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.188911704312115
+  },
+  {
+    "id": "JGOS-Model/JGOS-31B-Citizen",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "mradermacher/gemma-3-12b-it-heretic-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.5448323066392882
+  },
+  {
+    "id": "google/gemma-3-12b-it",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.2758384668035592
+  },
+  {
+    "id": "microsoft/Phi-4-mini-instruct",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.3032169746748803
+  },
+  {
+    "id": "Abiray/gemma-4-E4B-it-heretic-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.1861738535249829
+  },
+  {
+    "id": "UnfilteredAI/DAN-Qwen3-1.7B",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.0869267624914443
+  },
+  {
+    "id": "huihui-ai/Qwen2.5-72B-Instruct-abliterated",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.620807665982204
+  },
+  {
+    "id": "Intel/gemma-4-26B-A4B-it-int4-AutoRound",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.1861738535249829
+  },
+  {
+    "id": "microsoft/VibeVoice-ASR-HF",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.2737850787132101
+  },
+  {
+    "id": "baichuan-inc/Baichuan-M3-235B",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.405201916495551
+  },
+  {
+    "id": "North-ML1/Wind-Edge-1.6-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.10403832991101986
+  },
+  {
+    "id": "rishi-r-rishi-r/Mintaka-E-170M-HMT",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.038329911019849415
+  },
+  {
+    "id": "mlx-community/Qwen3.6-35B-A3B-OptiQ-4bit",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.12320328542094455
+  },
+  {
+    "id": "Offensivesec/Qwen3.5-2B_dental_v1",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.07665982203969883
+  },
+  {
+    "id": "mistralai/Mistral-Large-3-675B-Instruct-2512",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.5311430527036276
+  },
+  {
+    "id": "0xSero/Qwen3.6-35B-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.14784394250513347
+  },
+  {
+    "id": "CohereLabs/tiny-aya-water-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.31211498973305957
+  },
+  {
+    "id": "nvidia/Gemma-4-31B-IT-NVFP4",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.188911704312115
+  },
+  {
+    "id": "mradermacher/DigitalAhmed_V7.1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.049281314168377825
+  },
+  {
+    "id": "llm-jp/llm-jp-3-1.8b",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.7111567419575633
+  },
+  {
+    "id": "mradermacher/gemma-4-E2B-it-ultra-uncensored-heretic-i1-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.12046543463381246
+  },
+  {
+    "id": "google/mt5-base",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "batiai/Mistral-Medium-3.5-128B-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.10951403148528405
+  },
+  {
+    "id": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.3853524982888432
+  },
+  {
+    "id": "DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.3805612594113621
+  },
+  {
+    "id": "vrfai/gemma-4-12B-it-nvfp4",
+    "loads": false,
+    "cause": "other_error",
+    "age_years": 0.01642710472279261
+  },
+  {
+    "id": "LoliRimuru/moeFussion",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 3.2799452429842573
+  },
+  {
+    "id": "TeichAI/gemma-4-31B-it-Claude-Opus-Distill-v2-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.16153319644079397
+  },
+  {
+    "id": "ByteDance-Seed/UI-TARS-1.5-7B",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.1498973305954825
+  },
+  {
+    "id": "laion/CLIP-ViT-B-16-DataComp.L-s1B-b8K",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 3.1238877481177276
+  },
+  {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.727583846680356
+  },
+  {
+    "id": "timm/resnet50.a1_in1k",
+    "loads": false,
+    "cause": "removed_or_missing",
+    "age_years": 3.1813826146475015
+  },
+  {
+    "id": "JDONE-Research/AIOne-Agent-52B-A36B-it",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.08213552361396304
+  },
+  {
+    "id": "black-forest-labs/FLUX.1-Redux-dev",
+    "loads": false,
+    "cause": "gated_or_auth",
+    "age_years": 1.5523613963039014
+  },
+  {
+    "id": "qualcomm/RTMPose-Body2d",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.9637234770704997
+  },
+  {
+    "id": "Salesforce/blip-image-captioning-base",
+    "loads": true,
+    "cause": null,
+    "age_years": 3.4934976043805612
+  },
+  {
+    "id": "ubergarm/Qwen3.5-35B-A3B-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.2874743326488706
+  },
+  {
+    "id": "Jundot/Qwen3.6-35B-A3B-oQ6-mtp",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.07939767282683094
+  },
+  {
+    "id": "unsloth/Qwen3.6-27B-MTP-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.08213552361396304
+  },
+  {
+    "id": "tiiuae/falcon-mamba-7b",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.8973305954825461
+  },
+  {
+    "id": "TheBloke/dolphin-2.1-mistral-7B-GGUF",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.6639288158795345
+  },
+  {
+    "id": "Qwen/Qwen3.5-2B-Base",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.27652292950034224
+  },
+  {
+    "id": "Brian6145/Qwen3.6-27B-Claude-Opus-Sonnet-DistilledV2-MTP-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.05475701574264202
+  },
+  {
+    "id": "Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.11498973305954825
+  },
+  {
+    "id": "black-forest-labs/FLUX.2-klein-4b-nvfp4",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.4024640657084189
+  },
+  {
+    "id": "OpenMOSS-Team/MOSS-Music-8B-Thinking",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.13689253935660506
+  },
+  {
+    "id": "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.5742642026009583
+  },
+  {
+    "id": "hfl/chinese-roberta-wwm-ext",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "yiyanghkust/finbert-tone-chinese",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.3408624229979464
+  },
+  {
+    "id": "kakaocorp/kanana-2-30b-a3b-instruct-2601",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.4024640657084189
+  },
+  {
+    "id": "cosmicproc/Qwen3.5-4B-NVFP4",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.2190280629705681
+  },
+  {
+    "id": "lyf/Qwen3.6-27B-uncensored-heretic-v2-NVFP4-MTP",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.10951403148528405
+  },
+  {
+    "id": "timm/vit_large_patch14_clip_336.laion2b_ft_augreg_inat21",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.8720054757015743
+  },
+  {
+    "id": "bairimengxiangjia/magnum-v4-12b-gguf",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.038329911019849415
+  },
+  {
+    "id": "nafie-ai/nafie-473M",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.049281314168377825
+  },
+  {
+    "id": "nvidia/Llama-3.1-8B-Instruct-FP8",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.7796030116358659
+  },
+  {
+    "id": "openbmb/AgentCPM-GUI",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 1.0896646132785763
+  },
+  {
+    "id": "mach9243/s2-pro-gguf",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.2080766598220397
+  },
+  {
+    "id": "unsloth/Qwen2.5-Coder-3B-Instruct-128K-GGUF",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.5742642026009583
+  },
+  {
+    "id": "google-bert/bert-base-multilingual-cased",
+    "loads": true,
+    "cause": null,
+    "age_years": 4.271047227926078
+  },
+  {
+    "id": "batiai/DeepSeek-V4-Flash-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.10403832991101986
+  },
+  {
+    "id": "Tesslate/OmniCoder-9B",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.2464065708418891
+  },
+  {
+    "id": "nicher92/saga-embed_v1",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.15879534565366188
+  },
+  {
+    "id": "Trendyol/Trendyol-Cybersecurity-LLM-Qwen3-32B-Q8_0-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.9774127310061602
+  },
+  {
+    "id": "LiquidAI/LFM2.5-1.2B-Thinking",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.3860369609856263
+  },
+  {
+    "id": "neuracoder/neura-fa-en-1.9b",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.010951403148528405
+  },
+  {
+    "id": "DevQuasar/google.gemma-4-12B-it-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.019164955509924708
+  },
+  {
+    "id": "amkkk/Qwen3.5-0.8B-GGUF-uncensored-opus-distill",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.26283367556468173
+  },
+  {
+    "id": "Barrin666/NSFW-flash",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.25735797399041754
+  },
+  {
+    "id": "3loi/SER-Odyssey-Baseline-WavLM-Multi-Attributes",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 2.2642026009582477
+  },
+  {
+    "id": "nvidia/llama-nemotron-colembed-vl-3b-v2",
+    "loads": false,
+    "cause": "needs_trust_remote_code",
+    "age_years": 0.4024640657084189
+  },
+  {
+    "id": "google/paligemma-3b-pt-224",
+    "loads": true,
+    "cause": null,
+    "age_years": 2.0752908966461328
+  },
+  {
+    "id": "Chiling0/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-NVFP4",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.12320328542094455
+  },
+  {
+    "id": "Qwen/Qwen-Image",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.8542094455852156
+  },
+  {
+    "id": "sophosympatheia/Magistry-24B-v1.1",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.22176591375770022
+  },
+  {
+    "id": "tencent/Hy-MT2-7B",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.08213552361396304
+  },
+  {
+    "id": "cloudnathan5/gemma-4-12B-it-assistant-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.013689253935660506
+  },
+  {
+    "id": "Lakpriya44/LunarV3",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.008213552361396304
+  },
+  {
+    "id": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 1.111567419575633
+  },
+  {
+    "id": "wangkanai/wan22-qx-encoders-gguf",
+    "loads": false,
+    "cause": "unknown_architecture",
+    "age_years": 0.6187542778918549
+  },
+  {
+    "id": "Jiunsong/supergemma4-26b-uncensored-mlx-4bit-v2",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.16700889801505817
+  },
+  {
+    "id": "llmfan46/gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic",
+    "loads": true,
+    "cause": null,
+    "age_years": 0.07939767282683094
+  },
+  {
+    "id": "TechWolf/JobBERT-v2",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.4674880219028064
+  },
+  {
+    "id": "AITeamVN/Vietnamese_Reranker",
+    "loads": true,
+    "cause": null,
+    "age_years": 1.111567419575633
+  }
+]

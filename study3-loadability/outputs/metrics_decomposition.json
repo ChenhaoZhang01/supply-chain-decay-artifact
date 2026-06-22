@@ -1,0 +1,20 @@
+{
+  "n_decided": 185,
+  "cleanly_resolvable": 82,
+  "strata": {
+    "gguf_wrong_loader": 55,
+    "gated_needs_token": 10,
+    "needs_trust_remote_code": 10,
+    "genuine_breakage_non_gguf": 32
+  },
+  "loadable_in_principle": {
+    "n": 110,
+    "resolvable_rate": 0.709,
+    "genuine_failure_causes": {
+      "unknown_architecture": 21,
+      "other_error": 10,
+      "removed_or_missing": 1
+    }
+  },
+  "note": "GGUF = llama.cpp format, not transformers-loadable by design (format fragmentation, not decay). Genuine breakage = non-GGUF transformers checkpoints transformers can't resolve, dominated by unknown_architecture (model_type newer than installed transformers)."
+}
